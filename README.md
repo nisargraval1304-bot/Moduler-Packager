@@ -37,9 +37,9 @@ Run it using `python main.py`.
 
 ## Screenshots
 
-![Date and time operations](screenshots/output1.png)
-![Mathematical operations](screenshots/output2.png)
-![Unique identifier](screenshots/output3.png)
-![File operations](screenshots/output4.png)
-![Module explorer](screenshots/output5.png)
-![Exit](screenshots/output6.png)
+![Date and time operations](output1.png)
+![Mathematical operations](output2.png)
+![Unique identifier](output3.png)
+![File operations](output4.png)
+![Module explorer](output5.png)
+![Exit](output6.png)
